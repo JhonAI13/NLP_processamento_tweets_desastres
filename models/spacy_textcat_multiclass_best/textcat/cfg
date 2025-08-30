@@ -1,0 +1,16 @@
+{
+  "labels":[
+    "armageddon",
+    "body%20bags",
+    "damage",
+    "deluge",
+    "evacuate",
+    "fatalities",
+    "fear",
+    "harm",
+    "outbreak",
+    "sinking"
+  ],
+  "threshold":0.0,
+  "positive_label":null
+}
