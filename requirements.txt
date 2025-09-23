@@ -9,3 +9,10 @@ country_converter
 geopy
 tensorflow
 spacy
+google-generativeai
+python-dotenv
+textstat
+spellchecker
+pyspellchecker
+textblob
+ftfy
